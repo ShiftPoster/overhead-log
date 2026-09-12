@@ -2,7 +2,7 @@ name: Publish to PyPI
 
 on:
   workflow_run:
-    workflows: ["Run tests via tox"]
+    workflows: ["Test Python Package"]
     types:
       - completed
   release:
